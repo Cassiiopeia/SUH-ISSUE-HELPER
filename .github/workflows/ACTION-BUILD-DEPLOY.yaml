@@ -190,8 +190,10 @@ jobs:
 
       - name: 배포 완료 요약
         if: always()
+        env:
+          EV_INPUTS_BRANCH_GITHUB_REF_NAME: ${{ github.event.inputs.branch || github.ref_name }}
         run: |
-          DEPLOY_BRANCH="${{ github.event.inputs.branch || github.ref_name }}"
+          DEPLOY_BRANCH="${EV_INPUTS_BRANCH_GITHUB_REF_NAME}"
           echo ""
           echo "🎉 빌드 및 태그 이동 완료!"
           echo "━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━"
