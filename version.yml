@@ -1,4 +1,4 @@
-﻿# ===================================================================
+# ===================================================================
 # 프로젝트 버전 관리 파일
 # ===================================================================
 #
@@ -48,4 +48,5 @@ metadata:
   integration_date: "2025-11-10"
   template:
     options:
+      deploy_trigger_branch: "deploy"   # branch whose push runs the deploy workflows (missing = the default branch)
       semver_auto: false
