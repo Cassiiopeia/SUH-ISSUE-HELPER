@@ -151,6 +151,10 @@ feat/20250917_#123_로그인_페이지에서_비밀번호_입력_오류
 3. **특수문자 처리**: 한글, 영문, 숫��를 제외한 문자는 `_`로 변경
 4. **브랜치명 형식**: `{prefix}{YYYYMMDD}_#{issueNumber}_{normalizedTitle}`
 
+## 릴리스
+
+`deploy` 브랜치에 직접 merge/push하지 말고 `main` → `deploy` PR로 릴리스합니다. 직접 합치면 새 버전이 게시되지 않을 수 있습니다.
+
 ## 라이선스
 
 MIT License
